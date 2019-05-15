@@ -1,4 +1,4 @@
-The  is an essential part of the building. The main purpose of a roof is to enclose a particular space and protect it from sun, rain, snow, wind, and dust. For homes and buildings especially, a roof performs multiple functions, all of which are tied into providing protection. Different elements and parts of the roof provide protection to the structure's interior and exterior.
+The roof is an essential part of the building. The main purpose of a roof is to enclose a particular space and protect it from sun, rain, snow, wind, and dust. For homes and buildings especially, a roof performs multiple functions, all of which are tied into providing protection. Different elements and parts of the roof provide protection to the structure's interior and exterior.
 
 Main basic functions of roofs:-
 
